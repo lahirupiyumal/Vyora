@@ -8,8 +8,6 @@ build/
 coverage/
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -21,7 +19,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Editor files
-.vscode/*
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -39,3 +36,4 @@ Thumbs.db
 *.tmp
 *.temp
 
+config.bat
